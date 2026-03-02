@@ -205,7 +205,6 @@ All tests pass with the current implementation and validate correctness of the a
 
 - [Raft Consensus Algorithm Paper](https://raft.github.io/raft.pdf)
 - [Raft Visualization](https://raft.github.io/)
-- [Extended Raft FAQ](https://raft.github.io/raftpaper/raft-extended.pdf)
 
 ## License
 
